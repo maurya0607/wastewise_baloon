@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>WasteWise — Project Documentation | Team Shadow</title>
+  <style>
+    @page { size: A4; margin: 16mm 18mm; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+      color: #1e293b;
+      line-height: 1.55;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0;
+      background: #ffffff;
+    }
+    .top-bar {
+      background: #0f2942;
+      color: #ffffff;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+    .content { padding: 22px 24px 16px; }
+    .hero {
+      border-bottom: 3px solid #0d9488;
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      color: #0f2942;
+      margin: 0 0 4px;
+      font-size: 30px;
+      letter-spacing: -0.02em;
+    }
+    .hero .tagline {
+      color: #0d9488;
+      font-size: 15px;
+      font-weight: 600;
+      margin: 0 0 8px;
+    }
+    .hero .summary {
+      color: #475569;
+      font-size: 13.5px;
+      margin: 0;
+    }
+    h2 {
+      color: #0f2942;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border-left: 4px solid #0d9488;
+      padding-left: 10px;
+      margin: 22px 0 10px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 12px 0 18px;
+    }
+    .card {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-top: 3px solid #0f2942;
+      border-radius: 4px;
+      padding: 12px;
+    }
+    .card h3 {
+      margin: 0 0 6px;
+      font-size: 12px;
+      text-transform: uppercase;
+      color: #0f2942;
+      letter-spacing: 0.04em;
+    }
+    .card p {
+      margin: 0;
+      font-size: 12.5px;
+      color: #334155;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0 16px;
+      font-size: 12.5px;
+    }
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 8px 10px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #0f2942;
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 12px;
+    }
+    tr:nth-child(even) { background: #f8fafc; }
+    code {
+      background: #f1f5f9;
+      color: #0f2942;
+      padding: 2px 5px;
+      border-radius: 3px;
+      font-size: 11.5px;
+      font-family: Consolas, monospace;
+    }
+    ul { margin: 8px 0 14px; padding-left: 20px; font-size: 13px; }
+    li { margin-bottom: 6px; }
+    .footer {
+      margin-top: 26px;
+      padding-top: 10px;
+      border-top: 2px solid #0d9488;
+      display: flex;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <div class="top-bar">
+    <span>WasteWise | Intelligent Waste Management</span>
+    <span>BALoon National Hackathon 2.0</span>
+  </div>
+
+  <div class="content">
+    <div class="hero">
+      <h1>WasteWise</h1>
+      <p class="tagline">Smart Bins. Smarter Collection. Cleaner Cities.</p>
+      <p class="summary">
+        WasteWise is an IoT-enabled waste monitoring and collection-planning platform designed to help municipalities and campus facility teams identify which waste bins need attention first using real-time telemetry and an explainable collection priority engine.
+      </p>
+    </div>
+
+    <div class="grid-3">
+      <div class="card">
+        <h3>The Problem</h3>
+        <p>Fixed collection schedules leave high-fill bins overflowing while low-fill bins are serviced unnecessarily, wasting time, fuel, and effort.</p>
+      </div>
+      <div class="card">
+        <h3>The Solution</h3>
+        <p>Convert ultrasonic sensor readings into fill percentages, configurable alerts (Normal, Attention, Critical), and an ordered worklist.</p>
+      </div>
+      <div class="card">
+        <h3>Core Innovation</h3>
+        <p>An explainable Collection Priority Score (0–100) combining fill level, urgency, and time since last service.</p>
+      </div>
+    </div>
+
+    <h2>1. Team &amp; Live Deployment</h2>
+    <table>
+      <tr><th style="width: 28%;">Attribute</th><th>Details</th></tr>
+      <tr><td><strong>Team Name</strong></td><td>Shadow (Vishal Maurya — Team Leader, Mansi Revadkar — Member)</td></tr>
+      <tr><td><strong>Live Frontend (Vercel)</strong></td><td><a href="https://wastewise-iot-collection.vercel.app" target="_blank" style="color:#0d9488;font-weight:600;">https://wastewise-iot-collection.vercel.app</a></td></tr>
+      <tr><td><strong>Live Backend API (Render)</strong></td><td><a href="https://wastewise-iot-collection.onrender.com" target="_blank" style="color:#0d9488;font-weight:600;">https://wastewise-iot-collection.onrender.com</a></td></tr>
+      <tr><td><strong>GitHub Repository</strong></td><td><a href="https://github.com/maurya0607/wastewise-iot-collection" target="_blank" style="color:#0d9488;font-weight:600;">https://github.com/maurya0607/wastewise-iot-collection</a></td></tr>
+    </table>
+
+    <h2>2. Implemented Features &amp; Priority Engine</h2>
+    <ul>
+      <li><strong>Ultrasonic Distance → Fill %:</strong> <code>distanceToFillPercentage(distanceCm, binHeightCm)</code> converts sensor distance into estimated fill percentage (0–100%), supporting both physical ESP32/Arduino hardware and clearly labelled simulated readings (<code>isSimulated: true</code>).</li>
+      <li><strong>Configurable Alert Thresholds:</strong> Bins are classified as <code>Normal</code> (&lt; 60%), <code>Attention</code> (60–79%), or <code>Critical</code> (&ge; 80%) with action-oriented <code>recommendedAction</code> guidance.</li>
+      <li><strong>Explainable Priority Score (0–100):</strong> Combines Fill Level (0–60 pts), Urgency Status (0–25 pts), and Time Since Last Service (0–15 pts), returning a transparent <code>factors</code> breakdown for every bin.</li>
+      <li><strong>Full-Stack Operations Dashboard:</strong> Role-based access, Smart Bin registry, Priority Collection Queue, Route &amp; Map visualization, Analytics, and Support Tickets.</li>
+    </ul>
+
+    <h2>3. System Architecture &amp; Tech Stack</h2>
+    <table>
+      <tr><th>Layer</th><th>Technology</th><th>Purpose</th></tr>
+      <tr><td>Frontend</td><td>React.js, TypeScript, Tailwind CSS, Vite</td><td>Monitoring dashboard, priority queue, maps &amp; analytics</td></tr>
+      <tr><td>Backend</td><td>Node.js, Express.js</td><td>REST APIs, JWT authentication, validation &amp; priority logic</td></tr>
+      <tr><td>Database</td><td>MongoDB Atlas (Mongoose)</td><td>Users, smart bins, sensor readings &amp; collection history</td></tr>
+      <tr><td>Cloud Hosting</td><td>Vercel (Frontend) + Render (Backend)</td><td>Production deployment with CORS &amp; HTTPS</td></tr>
+    </table>
+
+    <h2>4. Key API Endpoints</h2>
+    <table>
+      <tr><th style="width: 38%;">Method &amp; Endpoint</th><th>Description</th></tr>
+      <tr><td><code>GET /api/health</code></td><td>Verifies backend service health and uptime</td></tr>
+      <tr><td><code>POST /api/auth/register</code> / <code>login</code></td><td>User registration and JWT-based authentication</td></tr>
+      <tr><td><code>GET /api/smart-bins</code></td><td>Lists all registered smart bins with status and fill levels</td></tr>
+      <tr><td><code>PATCH /api/smart-bins/:id/level</code></td><td>Accepts <code>currentLevel</code> or <code>distanceCm</code>; returns priority score &amp; alert status</td></tr>
+      <tr><td><code>GET /api/smart-bins/needs-collection</code></td><td>Returns collection worklist sorted by explainable Priority Score</td></tr>
+    </table>
+
+    <div class="footer">
+      <span>Team Shadow | WasteWise Documentation</span>
+      <span>BALoon National Hackathon 2.0</span>
+    </div>
+  </div>
+</body>
+</html>
